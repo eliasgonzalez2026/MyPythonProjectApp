@@ -1,6 +1,7 @@
 # Ejercicio 1: Trinomio Cuadrado Perfecto
 # Calcula (a + b)^2 = a^2 + 2ab + b^2
 # Se deja este código como ejemplo. Realice las pruebas de escritorio
+#Esta copia se actualizará en 3 meses.
 
 
 print('=' * 60)
